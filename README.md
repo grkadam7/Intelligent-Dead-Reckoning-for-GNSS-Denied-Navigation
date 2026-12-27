@@ -7,7 +7,7 @@ Built for **ISRO Smart India Hackathon Problem Statement 26168 — Smart Vehicle
 [![Python 3.7+](https://img.shields.io/badge/python-3.7%2B-blue.svg)](https://www.python.org/)
 [![Tests](https://img.shields.io/badge/tests-72%20passing-brightgreen.svg)]()
 [![Status](https://img.shields.io/badge/status-all%208%20phases%20complete%20(100%25)-brightgreen.svg)]()
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Apache License 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
 ![SIH 4-Way Trajectory Comparison](reports/figures/sih_4way_trajectory_comparison.png)
 
@@ -209,7 +209,7 @@ For full mathematical derivations, error bounds, and compliance verification aga
 
 ## License and data credits
 
-The original software is available under the [MIT License](LICENSE). The Hubli–Dharwad roads are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [third-party notices](THIRD_PARTY_NOTICES.md) for map data, test assets and bundled development tools.
+The original software is available under the [Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for copyright information. The Hubli–Dharwad roads are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [third-party notices](THIRD_PARTY_NOTICES.md) for map data, test assets and bundled development tools.
 
 ## References
 

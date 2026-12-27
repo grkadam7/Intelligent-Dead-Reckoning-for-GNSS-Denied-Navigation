@@ -38,7 +38,7 @@
     "memory_footprint_bytes": 184500
   },
   "license": {
-    "type": "MIT",
+    "type": "Apache-2.0",
     "attribution": "ISRO SIH Problem Statement 26168 Intelligent Dead Reckoning Project"
   }
 }
