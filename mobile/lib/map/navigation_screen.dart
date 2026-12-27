@@ -482,13 +482,22 @@ class _NavigationScreenState extends State<NavigationScreen> {
                     ),
                   ),
 
-                  // Map Attribution label
-                  Positioned(
+                  // Both regions load together. The first manifest covers only Coventry.
+                  const Positioned(
                     left: 12,
+                    right: 76,
                     bottom: 8,
-                    child: Text(
-                      widget.regionStore.manifest?.attribution ?? "Offline Vector Map (ISRO SIH 26168)",
-                      style: const TextStyle(color: Colors.white38, fontSize: 10),
+                    child: IgnorePointer(
+                      child: Text(
+                        "Coventry test grid · ISRO SIH 26168 (CC BY 4.0)\n"
+                        "Hubli–Dharwad · © OpenStreetMap contributors (ODbL)\n"
+                        "https://www.openstreetmap.org/copyright",
+                        style: TextStyle(
+                          color: Colors.white,
+                          backgroundColor: Color(0xE61B1E22),
+                          fontSize: 11,
+                        ),
+                      ),
                     ),
                   ),
                 ],

@@ -207,6 +207,10 @@ For full mathematical derivations, error bounds, and compliance verification aga
 
 ---
 
+## License and data credits
+
+The original software is available under the [MIT License](LICENSE). The Hubli–Dharwad roads are © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [third-party notices](THIRD_PARTY_NOTICES.md) for map data, test assets and bundled development tools.
+
 ## References
 
 - [IO-VNBD: Inertial and Odometry Benchmark Dataset for Ground Vehicle Positioning](https://github.com/onyekpeu/IO-VNBD)

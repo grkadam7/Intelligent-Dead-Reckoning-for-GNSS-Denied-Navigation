@@ -103,6 +103,8 @@ def main() -> None:
         "zoom_levels": {"min_zoom": 12, "max_zoom": 18, "default_zoom": 15},
         "license": {
             "type": "ODbL-1.0",
+            "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+            "source": "https://www.openstreetmap.org/copyright",
             "attribution": "OpenStreetMap contributors",
         },
         "files": {
